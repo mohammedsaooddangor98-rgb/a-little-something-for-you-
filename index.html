@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1c">
+  <title>A Little Something for You ♡</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="stars"></div>
+
+  <main class="container">
+
+    <header class="hero">
+      <div class="lantern">✧</div>
+
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+      <h1>Just for you<span>.</span></h1>
+
+      <p class="subtitle">
+        Five little surprises, one for each day.
+        Open them whenever they unlock. ❤️
+      </p>
+    </header>
+
+    <section class="countdown-section">
+      <p id="countdownLabel">The first surprise unlocks in</p>
+
+      <div class="countdown">
+        <div class="time-box">
+          <span id="days">00</span>
+          <small>DAYS</small>
+        </div>
+
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>HOURS</small>
+        </div>
+
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>MINUTES</small>
+        </div>
+
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>SECONDS</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="surprises-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR LITTLE SURPRISES</p>
+          <h2>One day at a time</h2>
+        </div>
+
+        <span id="progressText">0 of 5 unlocked</span>
+      </div>
+
+      <div id="dayGrid" class="day-grid"></div>
+
+    </section>
+
+    <section class="music-section">
+      <div class="music-icon">♫</div>
+
+      <div class="music-info">
+        <h3>A little music</h3>
+        <p>Something to listen to while you're here.</p>
+      </div>
+
+      <button id="musicButton" class="music-button">
+        <span id="musicIcon">♫</span>
+        <span id="musicLabel">Play the song</span>
+      </button>
+
+      <audio id="backgroundMusic" loop>
+        <source src="assets/music/" type="audio/mpeg">
+      </audio>
+    </section>
+
+    <footer>
+      <p>Made with a little extra thought. ❤️</p>
+      <span>✧</span>
+    </footer>
+
+  </main>
+
+  <!-- SURPRISE MODAL -->
+
+  <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+
+    <div class="modal">
+
+      <button id="closeModal" class="close-button" aria-label="Close">
+        ×
+      </button>
+
+      <p id="modalDate" class="modal-date"></p>
+
+      <div class="modal-decoration">✧</div>
+
+      <h2 id="modalTitle"></h2>
+
+      <div class="gold-line"></div>
+
+      <p id="modalMessage" class="modal-message"></p>
+
+      <div class="modal-footer">♡</div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
